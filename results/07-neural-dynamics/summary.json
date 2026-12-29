@@ -1,0 +1,109 @@
+{
+  "dataset": "UCI HAR",
+  "epochs": 12,
+  "seed": 2026,
+  "subjects": {
+    "train": 16,
+    "validation": 5,
+    "test": 9
+  },
+  "rows": [
+    {
+      "method": "euler",
+      "steps": 4,
+      "field_evaluations": 4,
+      "noise_std": 0.0,
+      "validation_accuracy": 0.9564974902398216,
+      "test_accuracy": 0.9491007804546997
+    },
+    {
+      "method": "euler",
+      "steps": 4,
+      "field_evaluations": 4,
+      "noise_std": 0.1,
+      "validation_accuracy": 0.9564974902398216,
+      "test_accuracy": 0.9463861554122837
+    },
+    {
+      "method": "euler",
+      "steps": 4,
+      "field_evaluations": 4,
+      "noise_std": 0.2,
+      "validation_accuracy": 0.9564974902398216,
+      "test_accuracy": 0.9423142178486597
+    },
+    {
+      "method": "euler",
+      "steps": 4,
+      "field_evaluations": 4,
+      "noise_std": 0.4,
+      "validation_accuracy": 0.9564974902398216,
+      "test_accuracy": 0.9294197488971836
+    },
+    {
+      "method": "euler",
+      "steps": 8,
+      "field_evaluations": 8,
+      "noise_std": 0.0,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9477434679334917
+    },
+    {
+      "method": "euler",
+      "steps": 8,
+      "field_evaluations": 8,
+      "noise_std": 0.1,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9463861554122837
+    },
+    {
+      "method": "euler",
+      "steps": 8,
+      "field_evaluations": 8,
+      "noise_std": 0.2,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9423142178486597
+    },
+    {
+      "method": "euler",
+      "steps": 8,
+      "field_evaluations": 8,
+      "noise_std": 0.4,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9297590770274856
+    },
+    {
+      "method": "heun",
+      "steps": 4,
+      "field_evaluations": 8,
+      "noise_std": 0.0,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9484221241940957
+    },
+    {
+      "method": "heun",
+      "steps": 4,
+      "field_evaluations": 8,
+      "noise_std": 0.1,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9487614523243977
+    },
+    {
+      "method": "heun",
+      "steps": 4,
+      "field_evaluations": 8,
+      "noise_std": 0.2,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9443501866304717
+    },
+    {
+      "method": "heun",
+      "steps": 4,
+      "field_evaluations": 8,
+      "noise_std": 0.4,
+      "validation_accuracy": 0.9576129392080313,
+      "test_accuracy": 0.9321343739395996
+    }
+  ],
+  "notes": "Learned shared field, Euler and Heun; same epochs and initialization. Equal field evaluations do not imply equal wall time."
+}
